@@ -1,4 +1,29 @@
-# AGENTS.md - Coastal Alpine Tech portfolio
+# AGENTS.md — Coastal Alpine Tech Limited (Sovereign Stack)
+
+## 1. Repository Identity & Scope
+- **Owner:** Coastal Alpine Tech Limited (New Plymouth, Taranaki, New Zealand)
+- **Architecture:** Local-first, offline-capable Sovereign AI & Edge Telemetry Stack
+- **Primary Runtime:** Windows 11 workstation (`PowerShell`) & Raspberry Pi 5 (`ARM64` / local Ollama & Mosquitto MQTT)
+
+## 2. Hard Security & No-Exfiltration Boundaries
+Agents operating in this repository MUST obey the following invariants:
+1. **Zero Secret Exposure:** Never read, print, commit, or transmit `.env`, `*.pem`, `*.key`, SSH keys, API tokens, or unencrypted snapshots inside `/backups`.
+2. **No External Data Exfiltration:** Do not send local telemetry, proprietary `SKILL.md` definitions, client context, or internal configuration payloads to unauthorized external endpoints.
+3. **Sovereign Data Governance:** Respect localized storage boundaries and Te Mana Raraunga data sovereignty controls for all regional, environmental, and community data assets.
+4. **Pre-Commit Hygiene:** Before staging or committing any change, verify that no secrets, local paths (`C:\Users\Admin\...`), or debug dumps are tracked.
+
+## 3. Git & Worktree Isolation Rules
+- **Never commit directly to `main` or `master`.**
+- All automated edits, refactors, and documentation sweeps MUST execute inside an isolated git worktree (`git worktree add ../wt-<task-name> -b agent/<task-name>`).
+- Keep commits atomic, descriptive, and scoped to a single concern.
+
+## 4. Buyer-Ready Documentation & Code Standards
+To maintain due-diligence readiness across the portfolio:
+- **Deterministic Tests First:** Any logic change in `SkillChainManager`, `PluginManager`, or telemetry parsers must pass local unit/integration tests before a branch is marked ready.
+- **Keep `ARCHITECTURE.md` Current:** Any structural change to modules, ports, MQTT topics, or data schemas requires an accompanying update to `ARCHITECTURE.md` and `README.md`.
+- **Self-Contained Setup:** Ensure setup instructions work cleanly on fresh Windows 11 and Linux/Pi 5 environments without undocumented manual steps.
+
+---
 
 **Coastal Alpine Tech Limited - Pre-seed** | Taranaki | Aotearoa New Zealand  
 **R&D since 8 August 2025** | **Founded 8 August 2026**  
