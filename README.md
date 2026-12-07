@@ -71,6 +71,8 @@ For partnership or pilot enquiries: **[fivepanelhat@gmail.com](mailto:fivepanelh
 | [`NOTICE.md`](./NOTICE.md) | What a clone is / is not |
 | [`ARCHITECTURE.md`](./ARCHITECTURE.md) | Architecture posture (no install/bring-up) |
 | [`PUBLIC_POSTURE.md`](./PUBLIC_POSTURE.md) | Claim hygiene |
+| [`docs/HARNESS_POSTURE.md`](./docs/HARNESS_POSTURE.md) | CAT agent harness compliance & CI gate posture |
+| [`llms.txt`](./llms.txt) · [`organisation.json`](./organisation.json) | Answer & generative engine discovery (AEO / GEO) |
 | [`COMPLIANCE.md`](./COMPLIANCE.md) | Privacy / Te Mana Raraunga / HITL |
 | [`SECURITY.md`](./SECURITY.md) | Security posture |
 | [`COMPLIANCE_REGIONS.md`](./COMPLIANCE_REGIONS.md) | Regional packs pointer (detail private) |

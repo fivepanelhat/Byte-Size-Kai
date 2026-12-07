@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://github.com/fivepanelhat/Byte-Size-Kai#app",
+      "name": "Byte Size Kai",
+      "alternateName": ["Byte-Size-Kai"],
+      "applicationCategory": "BusinessApplication",
+      "applicationSubCategory": "Sovereign Agritech Digital Twin",
+      "operatingSystem": "Linux",
+      "url": "https://github.com/fivepanelhat/Byte-Size-Kai",
+      "sameAs": [
+        "https://github.com/fivepanelhat/Byte-Size-Kai",
+        "https://field-brave-palm-lagoon.grok.me/kai"
+      ],
+      "creator": {
+        "@id": "https://github.com/fivepanelhat/fivepanelhat#org"
+      },
+      "description": "Pre-seed sovereign, local-first crop digital twin product intent by Coastal Alpine Tech Limited (Taranaki, Aotearoa New Zealand). Agents draft; humans decide and actuate. Public repository is posture-only; simulated console is not a live farm node; Horowhenua Mana Kai is early test context only.",
+      "license": "https://github.com/fivepanelhat/Byte-Size-Kai/blob/main/LICENSE",
+      "keywords": [
+        "Byte Size Kai",
+        "Sovereign Agentic Edge AI",
+        "Agritech AI New Zealand",
+        "Local-first crop digital twin",
+        "Te Mana Raraunga",
+        "NZ Privacy Act 2020 IPP 3A",
+        "Human-in-the-loop AI",
+        "Safe NZ AI",
+        "Coastal Alpine Tech"
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://github.com/fivepanelhat/fivepanelhat#org",
+      "name": "Coastal Alpine Tech",
+      "legalName": "Coastal Alpine Tech Limited",
+      "alternateName": ["CAT", "Safe NZ AI", "Kiwi Edge AI"],
+      "url": "https://github.com/fivepanelhat/fivepanelhat",
+      "email": "fivepanelhat@gmail.com",
+      "founder": {
+        "@type": "Person",
+        "name": "the Founder",
+        "jobTitle": "Founder"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressRegion": "Taranaki",
+        "addressCountry": "NZ"
+      },
+      "disclaimer": "Not a government agency. Not an Algorithm Charter signatory. Not CoastalTech Taranaki and not Coastal Construction Taranaki."
+    }
+  ]
+}
