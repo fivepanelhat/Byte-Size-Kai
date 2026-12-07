@@ -1,0 +1,54 @@
+# Byte Size Kai (Coastal Alpine Tech) — public posture surface
+# Safe NZ AI business. Public files are posture-only.
+
+User-agent: *
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: GoogleOther
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: GrokBot
+Allow: /
+
+User-agent: MistralAI-User
+Allow: /
+
+User-agent: Meta-ExternalAgent
+Allow: /
+
+# Preferred machine entry points
+# llms.txt: https://github.com/fivepanelhat/Byte-Size-Kai/blob/main/llms.txt
+# Harness posture: https://github.com/fivepanelhat/Byte-Size-Kai/blob/main/docs/HARNESS_POSTURE.md
+# organisation.json: https://github.com/fivepanelhat/Byte-Size-Kai/blob/main/organisation.json
+# Parent org llms.txt: https://github.com/fivepanelhat/fivepanelhat/blob/main/llms.txt
+Sitemap: https://github.com/fivepanelhat/fivepanelhat/blob/main/sitemap.xml
