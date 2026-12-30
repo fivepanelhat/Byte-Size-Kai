@@ -1,6 +1,6 @@
 # NOTICE — Byte Size Kai (public posture)
 
-**Updated:** 22 September 2026  
+**Updated:** 30 December 2026  
 **Claim tier:** posture only. Pre-seed.
 
 This public repository is a **door**, not a product kit.
@@ -12,7 +12,6 @@ A clone of this tree does **not** include a greenhouse controller, firmware, ins
 - Product intent and claim hygiene for Byte Size Kai
 - HITL autonomy ceiling: agents draft and prepare; humans decide, sign, file, send, pay, and actuate
 - Privacy, security, and Te Mana Raraunga *design-target* notices
-- Pointers to the simulated browser console (not a live node)
 
 ## What this tree is not
 
@@ -30,8 +29,7 @@ Public filenames that previously hinted at those surfaces (`esp32/`, `edgeAuth.j
 ## How to evaluate
 
 1. Read [`README.md`](./README.md) and [`PUBLIC_POSTURE.md`](./PUBLIC_POSTURE.md).
-2. Open the simulated console linked from the README — it is not a live on-site node.
-3. Partnership or pilot evaluation packs are available under written agreement only: **fivepanelhat@gmail.com**.
+2. Partnership or pilot evaluation packs are available under written agreement only: **fivepanelhat@gmail.com**.
 
 Do not treat `git clone` as an install.
 
