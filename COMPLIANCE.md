@@ -1,7 +1,7 @@
 # COMPLIANCE.md — Byte Size Kai (public posture)
 
 **Coastal Alpine Tech Limited** | **Product:** Byte Size Kai  
-**Updated:** 23 September 2026  
+**Updated:** 30 December 2026  
 **Status:** Public posture only. Not a compliance certificate, audit report, or legal advice.
 
 ## Fleet mandatory posture
@@ -30,8 +30,6 @@ Byte Size Kai sits under Coastal Alpine Tech governance. Company pages, not prod
 - [CAT Sovereign Governance Layer](https://github.com/fivepanelhat/fivepanelhat/blob/main/docs/public/cat-sovereign-governance-layer.md)
 - [Safe NZ AI](https://github.com/fivepanelhat/fivepanelhat/blob/main/SAFE_NZ_AI.md) — operating description, not a government badge
 - [Trust Center](https://github.com/fivepanelhat/fivepanelhat/blob/main/TRUST_CENTER.md)
-
-Simulated Digital Twin (not a live fleet): [console](https://field-brave-palm-lagoon.grok.me/kai) · [architecture UI](https://field-brave-palm-lagoon.grok.me/architecture?layer=twin)
 
 ### Limitations
 

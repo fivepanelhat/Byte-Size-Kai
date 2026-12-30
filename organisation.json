@@ -11,13 +11,12 @@
       "operatingSystem": "Linux",
       "url": "https://github.com/fivepanelhat/Byte-Size-Kai",
       "sameAs": [
-        "https://github.com/fivepanelhat/Byte-Size-Kai",
-        "https://field-brave-palm-lagoon.grok.me/kai"
+        "https://github.com/fivepanelhat/Byte-Size-Kai"
       ],
       "creator": {
         "@id": "https://github.com/fivepanelhat/fivepanelhat#org"
       },
-      "description": "Pre-seed sovereign, local-first crop digital twin product intent by Coastal Alpine Tech Limited (Taranaki, Aotearoa New Zealand). Agents draft; humans decide and actuate. Public repository is posture-only; simulated console is not a live farm node; Horowhenua Mana Kai is early test context only.",
+      "description": "Pre-seed sovereign, local-first crop digital twin product intent by Coastal Alpine Tech Limited (Taranaki, Aotearoa New Zealand). Agents draft; humans decide and actuate. Public repository is posture-only; no public simulated console is published; Horowhenua Mana Kai is early test context only.",
       "license": "https://github.com/fivepanelhat/Byte-Size-Kai/blob/main/LICENSE",
       "keywords": [
         "Byte Size Kai",

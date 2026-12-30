@@ -38,18 +38,10 @@ A clone of this repository is **not** a controller. See [`NOTICE.md`](./NOTICE.m
 This public tree is posture only. Evaluation is not `git clone` + install.
 
 1. Read [`PUBLIC_POSTURE.md`](./PUBLIC_POSTURE.md) and [`NOTICE.md`](./NOTICE.md).
-2. Open the **simulated console** (not a live node): [field-brave-palm-lagoon.grok.me/kai](https://field-brave-palm-lagoon.grok.me/kai).
-3. Architecture UI (same console, twin layer): [field-brave-palm-lagoon.grok.me/architecture?layer=twin](https://field-brave-palm-lagoon.grok.me/architecture?layer=twin).
-4. Runtime, firmware, hardware packs, and pilot evaluation materials are available under **written agreement only** — email **fivepanelhat@gmail.com** (no prices or methods on public GitHub).
-5. Security findings: use [private vulnerability reporting](https://github.com/fivepanelhat/Byte-Size-Kai/security/advisories/new), not a public issue. See [`SECURITY.md`](./SECURITY.md).
+2. Runtime, firmware, hardware packs, and pilot evaluation materials are available under **written agreement only** — email **fivepanelhat@gmail.com** (no prices or methods on public GitHub).
+3. Security findings: use [private vulnerability reporting](https://github.com/fivepanelhat/Byte-Size-Kai/security/advisories/new), not a public issue. See [`SECURITY.md`](./SECURITY.md).
 
 Cite this public door with [`CITATION.cff`](./CITATION.cff). Licence: proprietary — [`LICENSE`](./LICENSE) (`LicenseRef-CoastalAlpineTech-Proprietary`).
-
-## Try the Digital Twin
-
-Simulated console — not a live node. Same forest-glass commercial-entry UI as SprintIT · MintIT.
-
-**[Open console](https://field-brave-palm-lagoon.grok.me/kai)** · **[Architecture UI](https://field-brave-palm-lagoon.grok.me/architecture?layer=twin)**
 
 ## Field context (claim hygiene)
 
