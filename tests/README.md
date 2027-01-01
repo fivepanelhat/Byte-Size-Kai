@@ -1,6 +1,6 @@
 # Tests — public notice
 
-**Updated:** 22 September 2026
+**Updated:** 2 January 2027
 
 Public test packs are **not published** on this tree. Method-shaped filenames have been removed.
 

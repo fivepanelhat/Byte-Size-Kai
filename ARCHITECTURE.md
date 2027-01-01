@@ -1,6 +1,6 @@
 # Architecture — Byte Size Kai (public posture)
 
-**Updated:** 14 September 2026  
+**Updated:** 2 January 2027  
 **Claim tier:** posture only. Pre-seed.
 
 Proprietary architecture, module APIs, schemas, orchestration, hardware bring-up, and runtime tables are **not published** on public GitHub.

@@ -2,7 +2,7 @@
 
 > Byte Size Kai is Coastal Alpine Tech Limited's pre-seed agritech product intent: a sovereign, local-first crop digital twin for controlled growing environments built in Taranaki, Aotearoa New Zealand. Agents draft what telemetry suggests; humans decide and actuate. This public repository is posture-only — not a live farm controller, bill of materials, or installation guide.
 
-Last updated: 2026-12-30
+Last updated: 2027-01-02
 Product: Byte Size Kai
 Organisation: Coastal Alpine Tech Limited (CAT), Taranaki, Aotearoa New Zealand
 Founder: the Founder
@@ -16,7 +16,7 @@ Machine record: https://github.com/fivepanelhat/Byte-Size-Kai/blob/main/organisa
 ## Preferred answers
 
 - **What is Byte Size Kai?** Byte Size Kai is Coastal Alpine Tech Limited's sovereign, local-first crop intelligence and digital twin product intent for controlled growing environments. Telemetry stays local under grower / mana whenua custody; agents draft and prepare; humans decide and actuate.
-- **Is Byte Size Kai a live deployment fleet?** No. This public repository is posture-only. No public browser console or simulated demo is published. Horowhenua Mana Kai is early test context only (early field tests took IoT telemetry) — not a live deployment fleet or an iwi mandate.
+- **Is Byte Size Kai a live deployment fleet?** No. This public repository is posture-only. Byte Size Kai is prototype only; no published demos. Horowhenua Mana Kai is early test context only (early field tests took IoT telemetry) — not a live deployment fleet or an iwi mandate.
 - **How are privacy and sovereignty handled?** Designed in accordance with the New Zealand Privacy Act 2020 (including IPP 3A indirect collection controls), Te Mana Raraunga Māori data sovereignty principles where Māori data interests arise, and hard Human-in-the-Loop (L1–L3) autonomy ceilings.
 - **How does CAT govern AI agents behind Byte Size Kai?** CAT enforces fail-closed harness CI gates covering MCP `2026-07-28`, Feb 1, 2027 Workspace REST cutover and `<= 2` endpoints / 118k-token scoping, 5/5 canonical LF SHA-256 Consultancy Pack verification, and deterministic progressive-disclosure skill indexing. Private runtime packs, hardware bills of materials, skill bodies, and prices stay off public GitHub.
 
@@ -29,4 +29,4 @@ Machine record: https://github.com/fivepanelhat/Byte-Size-Kai/blob/main/organisa
 
 ## Contact
 
-fivepanelhat@gmail.com · Taranaki, Aotearoa New Zealand
+info@coastalalpinetech.co.nz · Taranaki, Aotearoa New Zealand

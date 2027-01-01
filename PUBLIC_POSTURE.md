@@ -1,14 +1,14 @@
 # Public posture — Byte Size Kai
 
 **Claim tier: posture only. Pre-seed.**  
-**Updated:** 30 December 2026
+**Updated:** 2 January 2027
 
 - Byte Size Kai is Coastal Alpine Tech’s **P0 agritech product intent** (crop / microgreens intelligence).
 - Horowhenua **Mana Kai is pilot context only**. This repo does not claim a completed deployment fleet, iwi mandate, or partner programme.
-- Days 0–30 public engineering proof for the stack is **Weaver + AquaGuard**, not this public tree.
+- Days 0–30 public engineering proof for the stack is not this public tree.
 - Do not describe CAT as “New Zealand’s leader” or as collaborating with named funders unless a published agreement exists.
-- No public simulated console or demo URL is published. Digital twin evaluation materials remain commercial-track / private.
+- Byte Size Kai is prototype only; no published demos. Digital twin evaluation materials remain commercial-track / private.
 - Install, bootstrap, hardware commissioning, runtime packs, skill bodies, firmware, schemas, and **R&D artefact indexes** stay **commercial-track / private** (written agreement).
 - Public Drive folder links and internal strategy indexes do **not** belong on this tree. See [`NOTICE.md`](./NOTICE.md).
 
-Congruence snippet language must match this file. Merge with the landing and NZ-Start-Up posture PRs when those move.
+Congruence snippet language must match this file. Keep this wording aligned with the company profile.

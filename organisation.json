@@ -16,7 +16,7 @@
       "creator": {
         "@id": "https://github.com/fivepanelhat/fivepanelhat#org"
       },
-      "description": "Pre-seed sovereign, local-first crop digital twin product intent by Coastal Alpine Tech Limited (Taranaki, Aotearoa New Zealand). Agents draft; humans decide and actuate. Public repository is posture-only; no public simulated console is published; Horowhenua Mana Kai is early test context only.",
+      "description": "Pre-seed sovereign, local-first crop digital twin product intent by Coastal Alpine Tech Limited (Taranaki, Aotearoa New Zealand). Agents draft; humans decide and actuate. Public repository is posture-only; prototype only; no published demos; Horowhenua Mana Kai is early test context only.",
       "license": "https://github.com/fivepanelhat/Byte-Size-Kai/blob/main/LICENSE",
       "keywords": [
         "Byte Size Kai",
@@ -37,7 +37,7 @@
       "legalName": "Coastal Alpine Tech Limited",
       "alternateName": ["CAT", "Safe NZ AI", "Kiwi Edge AI"],
       "url": "https://github.com/fivepanelhat/fivepanelhat",
-      "email": "fivepanelhat@gmail.com",
+      "email": "info@coastalalpinetech.co.nz",
       "founder": {
         "@type": "Person",
         "name": "the Founder",

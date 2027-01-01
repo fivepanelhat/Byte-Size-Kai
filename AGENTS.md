@@ -1,6 +1,6 @@
 # AGENTS.md — Byte Size Kai (public posture)
 
-**Updated:** 14 September 2026  
+**Updated:** 2 January 2027  
 **Org:** [fivepanelhat/fivepanelhat](https://github.com/fivepanelhat/fivepanelhat)
 
 Instructions for assistants working in this **public** repository.

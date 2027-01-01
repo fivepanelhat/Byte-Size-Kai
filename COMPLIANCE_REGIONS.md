@@ -1,6 +1,6 @@
 # COMPLIANCE_REGIONS.md — public notice
 
-**Updated:** 14 September 2026  
+**Updated:** 2 January 2027  
 **Status:** Public posture only.
 
 Multi-region compliance mapping packs are **commercial-track / private**.

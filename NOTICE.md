@@ -1,6 +1,6 @@
 # NOTICE — Byte Size Kai (public posture)
 
-**Updated:** 30 December 2026  
+**Updated:** 2 January 2027  
 **Claim tier:** posture only. Pre-seed.
 
 This public repository is a **door**, not a product kit.
@@ -29,7 +29,7 @@ Public filenames that previously hinted at those surfaces (`esp32/`, `edgeAuth.j
 ## How to evaluate
 
 1. Read [`README.md`](./README.md) and [`PUBLIC_POSTURE.md`](./PUBLIC_POSTURE.md).
-2. Partnership or pilot evaluation packs are available under written agreement only: **fivepanelhat@gmail.com**.
+2. Partnership or pilot evaluation packs are available under written agreement only: **info@coastalalpinetech.co.nz**.
 
 Do not treat `git clone` as an install.
 

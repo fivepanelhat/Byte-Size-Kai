@@ -1,7 +1,7 @@
 # COMPLIANCE.md — Byte Size Kai (public posture)
 
 **Coastal Alpine Tech Limited** | **Product:** Byte Size Kai  
-**Updated:** 30 December 2026  
+**Updated:** 2 January 2027  
 **Status:** Public posture only. Not a compliance certificate, audit report, or legal advice.
 
 ## Fleet mandatory posture

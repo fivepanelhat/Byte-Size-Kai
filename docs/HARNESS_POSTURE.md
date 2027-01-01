@@ -2,7 +2,7 @@
 
 - **Maintainer:** Founder, Coastal Alpine Tech (CAT)
 - **Last Synced:** 2026-12-07
-- **Catalogue Posture:** 242 versioned skill definitions across 5 verified Consultancy Pack manifests (canonical LF SHA-256 verified in CI)
+- **Catalogue Posture:** 243 sovereign skills across 5 verified Consultancy Pack manifests (canonical LF SHA-256 verified in CI)
 - **Progressive Disclosure:** Deterministic frontmatter-only skill index (`INDEX.json`) verified fail-closed in CI so agents route without loading full procedure bodies
 - **Compliance Gates Active:**
   - **Gate A:** NZ Privacy Act 2020 IPP 3A indirect collection controls & Te Mana Raraunga alignment
