@@ -1,6 +1,6 @@
 # Security Policy — Byte Size Kai
 
-**Updated:** 22 September 2026  
+**Updated:** 2 January 2027  
 **Status:** Public posture only. Not a penetration-test report or certification.
 
 ## Supported versions
@@ -13,7 +13,7 @@ Only the `main` branch of this public repository is supported for security *noti
 
 1. **Preferred:** [GitHub private vulnerability reporting](https://github.com/fivepanelhat/Byte-Size-Kai/security/advisories/new) on this repository.  
    If that page is missing the report button, enable *Private vulnerability reporting* under repository Settings → Code security (founder HITL).
-2. Or email **fivepanelhat@gmail.com** with subject `SECURITY: Byte-Size-Kai`.
+2. Or email **admin@coastalalpinetech.co.nz** with subject `SECURITY: Byte-Size-Kai`.
 
 Include: affected surface (public docs vs suspected runtime), steps to reproduce if safe, and whether the finding is already public.
 

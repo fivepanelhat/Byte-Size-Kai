@@ -1,6 +1,6 @@
 # Byte Size Kai
 
-[![Status](https://img.shields.io/badge/Status-Pre--seed%20%2F%20early%20field%20tests-0f766e)](./PUBLIC_POSTURE.md)
+[![Status](https://img.shields.io/badge/Status-Prototype-0f766e)](./PUBLIC_POSTURE.md)
 [![Privacy](https://img.shields.io/badge/Privacy-Local--first%20%2B%20Privacy%20Act%202020-00247D)](./COMPLIANCE.md)
 [![Te Mana Raraunga](https://img.shields.io/badge/Te%20Mana%20Raraunga-In%20accordance-0f766e)](./COMPLIANCE.md)
 [![HITL](https://img.shields.io/badge/HITL-Draft%2FPrepare%20only-dc2626)](./COMPLIANCE.md)
@@ -13,6 +13,8 @@
 **Byte Size Kai turns on-paddock sensor telemetry into a local-first crop digital twin — agents draft what the data suggests; humans decide what happens next.**
 
 **Coastal Alpine Tech Limited** — pre-seed, Taranaki, Aotearoa New Zealand.
+
+Website: [coastalalpinetech.co.nz](https://coastalalpinetech.co.nz/) · Skill packs: [skills.coastalalpinetech.co.nz](https://skills.coastalalpinetech.co.nz/)
 
 Part of the [Kiwi Edge AI Stack](https://github.com/fivepanelhat/fivepanelhat) (public posture).
 
@@ -38,7 +40,7 @@ A clone of this repository is **not** a controller. See [`NOTICE.md`](./NOTICE.m
 This public tree is posture only. Evaluation is not `git clone` + install.
 
 1. Read [`PUBLIC_POSTURE.md`](./PUBLIC_POSTURE.md) and [`NOTICE.md`](./NOTICE.md).
-2. Runtime, firmware, hardware packs, and pilot evaluation materials are available under **written agreement only** — email **fivepanelhat@gmail.com** (no prices or methods on public GitHub).
+2. Runtime, firmware, hardware packs, and pilot evaluation materials are available under **written agreement only** — email **info@coastalalpinetech.co.nz** (no prices or methods on public GitHub).
 3. Security findings: use [private vulnerability reporting](https://github.com/fivepanelhat/Byte-Size-Kai/security/advisories/new), not a public issue. See [`SECURITY.md`](./SECURITY.md).
 
 Cite this public door with [`CITATION.cff`](./CITATION.cff). Licence: proprietary — [`LICENSE`](./LICENSE) (`LicenseRef-CoastalAlpineTech-Proprietary`).
@@ -54,7 +56,9 @@ See [`PUBLIC_POSTURE.md`](./PUBLIC_POSTURE.md).
 
 ## Partnership enquiries
 
-For partnership or pilot enquiries: **[fivepanelhat@gmail.com](mailto:fivepanelhat@gmail.com)**.
+[Book a 30-minute scoping call](https://coastalalpinetech.co.nz/enquire.html#book)
+
+For partnership or pilot enquiries: **[info@coastalalpinetech.co.nz](mailto:info@coastalalpinetech.co.nz)**.
 
 ## Public docs (posture only)
 
@@ -83,6 +87,18 @@ For partnership or pilot enquiries: **[fivepanelhat@gmail.com](mailto:fivepanelh
 | **NZ Privacy Act 2020** | Designed in accordance with the Privacy Act 2020. |
 | **Te Mana Raraunga** | Designed in accordance with Te Mana Raraunga principles where Māori data interests arise. |
 | **HITL** | Agents draft/prepare; humans approve high-stakes outcomes. See [Governance](https://github.com/fivepanelhat/fivepanelhat/blob/main/GOVERNANCE.md). |
+
+## Standards and terms
+
+- [CAT-SD-001 Budgets](https://skills.coastalalpinetech.co.nz/standards/cat-sd-001.html)
+- [CAT-SD-002 Verification](https://skills.coastalalpinetech.co.nz/standards/cat-sd-002.html)
+- [CAT-SD-003 Local Records](https://skills.coastalalpinetech.co.nz/standards/cat-sd-003.html)
+- [CAT-SD-004 Design Lock](https://skills.coastalalpinetech.co.nz/standards/cat-sd-004.html)
+- [Terms of Sale](https://coastalalpinetech.co.nz/terms.html)
+- [Skill Licence](https://coastalalpinetech.co.nz/licence.html)
+- [Privacy Notice](https://coastalalpinetech.co.nz/privacy.html)
+
+This repository remains proprietary. See [LICENSE](./LICENSE).
 
 ## License
 
