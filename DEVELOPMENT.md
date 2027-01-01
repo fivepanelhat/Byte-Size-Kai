@@ -1,6 +1,6 @@
 # Development — public posture
 
-**Updated:** 14 September 2026
+**Updated:** 2 January 2027
 
 Local-dev cookbooks, MQTT/dev harnesses, schemas, and Core wiring are **commercial-track / private**.
 

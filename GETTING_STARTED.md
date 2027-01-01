@@ -1,6 +1,6 @@
 # Getting started — public notice
 
-**Updated:** 14 September 2026
+**Updated:** 2 January 2027
 
 Public getting-started, quick-start, and evaluation install paths are **not published** on this repository.
 
